@@ -1,0 +1,66 @@
+═══════════════════════════════════════════════════════════════════
+    CONSOLIDADOR DE ARCHIVOS XML - INSTRUCCIONES SIMPLES
+═══════════════════════════════════════════════════════════════════
+
+🎯 ¿QUÉ HACE ESTE PROGRAMA?
+
+Toma todos los archivos XML de libros y los une en un solo archivo
+para que puedas abrirlo en OnixEdit y exportarlo a CSV.
+
+
+📋 PASOS PARA USAR (MUY FÁCIL):
+
+1️⃣  Haz DOBLE CLIC en el archivo:
+    "INICIAR GUI.bat"
+
+2️⃣  Se abrirá una ventana con botones.
+    Presiona el botón "📁 Abrir carpeta 'Procesar'"
+
+3️⃣  Copia y pega TODOS los archivos XML que te enviaron
+    en esa carpeta que se abrió.
+
+4️⃣  Regresa a la ventana del programa y presiona el botón:
+    "▶️ Consolidar Archivos XML"
+
+5️⃣  Espera unos segundos... ¡Listo!
+    Verás un mensaje que dice "¡Archivos consolidados exitosamente!"
+
+6️⃣  Presiona el botón "📂 Ver archivos procesados"
+    Ahí encontrarás tu archivo XML consolidado.
+
+7️⃣  Abre ese archivo en OnixEdit y exporta a CSV como siempre.
+
+
+═══════════════════════════════════════════════════════════════════
+
+❓ ¿PROBLEMAS?
+
+• Si el programa no abre:
+  - Verifica que Python esté instalado en tu PC
+  - Contacta a soporte técnico
+
+• Si dice "No se encontraron archivos XML":
+  - Asegúrate de copiar los archivos en la carpeta correcta
+  - Los archivos deben terminar en .xml
+
+• Si el archivo se ve mal en OnixEdit:
+  - Contacta a soporte técnico, puede ser un problema
+    con los archivos originales
+
+
+═══════════════════════════════════════════════════════════════════
+
+💡 CONSEJOS:
+
+✓ Puedes procesar cuantos archivos quieras a la vez
+✓ El programa NO borra los archivos originales
+✓ Cada vez que ejecutas el programa crea un archivo nuevo
+  con la fecha y hora en el nombre
+✓ NO necesitas abrir el Command Prompt ni escribir comandos
+
+
+═══════════════════════════════════════════════════════════════════
+
+📧 SOPORTE: Contacta al equipo de desarrollo si necesitas ayuda
+
+═══════════════════════════════════════════════════════════════════

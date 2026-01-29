@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0927Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788416253630_9788416253630</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788416253630</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788416253630</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Alienta</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>¿Y si realmente pudieras?</TitleText>
+                    <Subtitle>La fuerza de tu determinación</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Pilar Jericó</PersonName>
+                <PersonNameInverted>Jericó, Pilar</PersonNameInverted>
+                <BiographicalNote>Pilar Jericó es una experta en cómo liderar y manejar cambios, con un doctorado en Organización de Empresas. Ha escrito ocho libros, varios de ellos bestsellers y traducidos a seis idiomas. Ha ganado veinticinco premios importantes, entre los que destaca el Primer Premio Nacional de Management, el Top 100 Mujer Líder y la Cruz al Mérito Militar y Cruz al Mérito Policial por el desarrollo del liderazgo.
+Es la presidenta ejecutiva y cofundadora de beUp, una consultora con oficinas en España, Estados Unidos y Argentina. Durante 25 años, ha ayudado a más de trescientas multinacionales y a sus dueños a mejorar y liderar mejor. Además, escribe para el periódico El País en un blog que alcanza los 4.2 millones de lectores al año. Ha dado más de dos mil charlas en veintitrés países y actualmente da clases como profesora invitada en Georgetown, en Washington D.C.
+Instagram: @pilarjerico
+LinkedIn: Pilar Jericó
+pilarjerico.com</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>176</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>176</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>1043770</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>34086</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>208334</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>SEL000000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>VS</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>SEL023000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>VSPM</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>¿Y si realmente pudieras?</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>La fuerza de la determinación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Pilar Jericó Rodríguez</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Alienta editorial</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Comprar libro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Determinación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Deseo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Convicción</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Desarrollo personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>motivación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>recursos</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>No miedo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Poderosamente frágiles</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Héroes cotidianos</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>A todos nos vienen bien ciertos cambios. Sabemos que nos conviene empezar una dieta o aprender inglés o bien aspectos más personales como cambiar de carrera profesional, dejar una relación, crear un entorno de trabajo mejor o dejar de enfadarnos por tonterías. Todos tenemos listas de sueños pendientes. La teoría la sabemos; sin embargo, pasa el tiempo y seguimos como si nada. El miedo, la comodidad, las lealtades ocultas o nuestra propia educación nos lleva a quedarnos en el mismo sitio.
+
+¡Pues bien, ya es hora de dar el paso! Podemos conseguirlo, porque contamos con una fuerza poderosa: Nuestra determinación. Nacimos con ella y lo que hace falta es despertarla para ser nosotros mismos, para conseguir nuestros sueños y para tomar decisiones que se nos resisten.
+
+Pilar Jericó, experta en desarrollo personal y profesional, te ayudará a lograrlo de un modo sencillo, ameno, con ejemplos inspiradores y cercanos, y con una metodología que ha sido testada en miles de personas, alumnos y lectores suyos.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Pilar Jericó es una experta en cómo liderar y manejar cambios, con un doctorado en Organización de Empresas. Ha escrito ocho libros, varios de ellos bestsellers y traducidos a seis idiomas. Ha ganado veinticinco premios importantes, entre los que destaca el Primer Premio Nacional de Management, el Top 100 Mujer Líder y la Cruz al Mérito Militar y Cruz al Mérito Policial por el desarrollo del liderazgo.
+Es la presidenta ejecutiva y cofundadora de beUp, una consultora con oficinas en España, Estados Unidos y Argentina. Durante 25 años, ha ayudado a más de trescientas multinacionales y a sus dueños a mejorar y liderar mejor. Además, escribe para el periódico El País en un blog que alcanza los 4.2 millones de lectores al año. Ha dado más de dos mil charlas en veintitrés países y actualmente da clases como profesora invitada en Georgetown, en Washington D.C.
+Instagram: @pilarjerico
+LinkedIn: Pilar Jericó
+pilarjerico.com</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>f0fcf26f56a8c495fa82807a26248c21</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788416253630.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>d20edd1340af602f91cb6eb621878333</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788416253630.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Alienta Editorial</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20160315</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20160315</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20160315</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788416253548</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788408104209</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788413443300</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788413443416</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788415320388</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788415678786</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788417568054</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788417568115</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788492414437</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788493485900</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20160315</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>8.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

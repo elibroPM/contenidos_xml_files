@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0947Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788423440047_9788423440047</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788423440047</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788423440047</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101B</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>El inversor inteligente</TitleText>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Benjamin Graham</PersonName>
+                <PersonNameInverted>Graham, Benjamin</PersonNameInverted>
+                <BiographicalNote>Benjamin Graham fue un destacado economista, profesor e inversor de Wall Street, conocido como el «padre de la inversión en valor». Profesor de inversores como Warren Buffett, es autor de la trilogía fundacional de la inversión neoclásica: Security Analysis, El inversor inteligente (Deusto, 2007) y La interpretación de los estados financieros (Deusto, 2022).</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Jason Zweig</PersonName>
+                <PersonNameInverted>Zweig, Jason</PersonNameInverted>
+                <BiographicalNote>Jason Zweig es el columnista de inversiones y ﬁnanzas personales de The Wall Street Journal desde 2008. Ha sido redactor jefe de Money y columnista invitado en Time (donde también fue redactor de la sección Economy &amp; Business) y CNN.com.
+Licenciado por la Universidad de Columbia, anteriormente Zweig fue redactor de fondos de inversión en la revista Forbes. Es también comentarista habitual en la televisión y la radio norteamericanas.
+Es autor de varias obras sobre ﬁnanzas e inversión, como Your Money and Your Brain, uno de los primeros libros que explora la neurociencia de la inversión.
+Zweig es también el responsable de la edición revisada y actualizada de El inversor inteligente, de Benjamin Graham (Deusto, 2022), y ayudó al psicólogo ganador del Premio Nobel Daniel Kahneman a escribir su libro Pensar rápido, pensar despacio.
+En Deusto se ha publicado su libro El pequeño libro para salvaguardar tu dinero (2019).</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>3</SequenceNumber>
+                <ContributorRole>B06</ContributorRole>
+                <PersonName>Alexandre Casanovas López</PersonName>
+                <PersonNameInverted>Casanovas López, Alexandre</PersonNameInverted>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Language>
+                <LanguageRole>02</LanguageRole>
+                <LanguageCode>eng</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>688</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>688</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>3244844</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>214791</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>1496521</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS027000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KF</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS050000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KFF</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro benjamin graham pdf</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>book benjamin graham</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro warren buffet</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>El inversor inteligente</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Benjamin Graham</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro finanzas</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>inversor</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>inversion</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>financieros</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>invertir en valor</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>valor</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Jason Zweig</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Benjamin Graham</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>warren buffet</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro benjamin graham</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>mejor libro inversión</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>guía inversores</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>wall street</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>el decano de wall street</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>el padre de la inversión</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro compra acciones</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro bolsa</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>estrategia inversión</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>el inversor inteligente segunda mano</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>el inversor inteligente nueva edición</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>«El mejor libro sobre inversión jamás escrito.» WARREN BUFFETT   BESTSELLER INTERNACIONAL EDICIÓN REVISADA Y ACTUALIZADA PRÓLOGO Y APÉNDICE DE WARREN BUFFETT
+La obra maestra de Benjamin Graham: la biblia de las finanzas que inspiró a Warren Buffett y descubrió al mundo la inversión en valor.
+Considerado el más importante consejero en inversión del siglo XX, Benjamin Graham enseñó e inspiró a financieros de todo el mundo. En El inversor inteligente, un libro que se convirtió en la biblia de los inversores ya desde su primera publicación en 1949, presentó su filosofía, basada en el concepto de "invertir en valor".
+A lo largo de sus páginas, Graham explica a los inversores cómo evitar errores de estrategia, al tiempo que describe cómo desarrollar un plan racional para comprar acciones y aumentar su valor. Todo ello pensando en el largo plazo, pues se trata de un método dirigido a inversores y no a especuladores: mientras que el especulador sólo tiene en cuenta las tendencias del mercado, el inversor obtiene sus beneficios con base en la disciplina y la investigación.
+En este bestseller internacional, Graham demuestra que lo más importante para planificar una estrategia de inversión no es la maximización de los beneficios, sino la minimización de las pérdidas. Con el paso de los años, el mercado ha ido dando la razón a todas y a cada una de las estrategias planteadas por Benjamin Graham, cuya obra sigue siendo una referencia ineludible.
+Esta edición, además, cuenta con la valiosa aportación del periodista financiero Jason Zweig, quien se ha encargado de comentar y actualizar el texto, trazando paralelismos entre los ejemplos aportados por Graham y las situaciones reales vividas en el mundo de las finanzas en los últimos años.
+El inversor inteligente, además de ser un clásico atemporal e imprescindible en cualquier biblioteca que se precie, es la obra más importante que se puede leer para proteger nuestras inversiones y alcanzar nuestros objetivos financieros.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Benjamin Graham fue un destacado economista, profesor e inversor de Wall Street, conocido como el «padre de la inversión en valor». Profesor de inversores como Warren Buffett, es autor de la trilogía fundacional de la inversión neoclásica: Security Analysis, El inversor inteligente (Deusto, 2007) y La interpretación de los estados financieros (Deusto, 2022).Jason Zweig es el columnista de inversiones y ﬁnanzas personales de The Wall Street Journal desde 2008. Ha sido redactor jefe de Money y columnista invitado en Time (donde también fue redactor de la sección Economy &amp; Business) y CNN.com.
+Licenciado por la Universidad de Columbia, anteriormente Zweig fue redactor de fondos de inversión en la revista Forbes. Es también comentarista habitual en la televisión y la radio norteamericanas.
+Es autor de varias obras sobre ﬁnanzas e inversión, como Your Money and Your Brain, uno de los primeros libros que explora la neurociencia de la inversión.
+Zweig es también el responsable de la edición revisada y actualizada de El inversor inteligente, de Benjamin Graham (Deusto, 2022), y ayudó al psicólogo ganador del Premio Nobel Daniel Kahneman a escribir su libro Pensar rápido, pensar despacio.
+En Deusto se ha publicado su libro El pequeño libro para salvaguardar tu dinero (2019).</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>fe51db83c92eece270e5ad5889a68e72</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423440047.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>83c10a4dbf0a04c396a79bde43695bb9</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423440047.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20251126</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20251126</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20251126</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423439348</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423420971</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423425174</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423426379</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423426515</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423427796</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423430659</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423430727</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423433308</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423433476</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423433612</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423433933</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423435968</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423436026</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423436347</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423436422</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423436453</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423436507</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423436620</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20251126</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>11.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0922Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788423437641_9788423437641</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788423437641</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788423437641</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101B</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Deusto</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>De invisible a invencible</TitleText>
+                    <Subtitle>Transforma tus talentos en una marca personal auténtica, influyente y rentable</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Vilma Núñez</PersonName>
+                <PersonNameInverted>Núñez, Vilma</PersonNameInverted>
+                <BiographicalNote>Vilma Núñez es CEO del Grupo Convierte Más y Business Marketing Advisor, y ocupa el cargo de rectora en la Universidad American Business. Es comunicadora de marketing, creadora de metodologías digitales, autora de libros y speaker internacional, y a través de sus consultorías, mentorías y formaciones ayuda a vender más a marcas y profesionales.
+ </BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>288</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>288</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>6696035</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>74317</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>539676</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS000000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJ</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS063000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJP</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Ediciones Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libros de Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libros de ediciones Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>De invisible a invencible</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>De invisible a invencible libro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libros sobre marca personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>De invisible a invencible y la construcción de una marca personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>quien es Vilma Nuñez</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libros de Vilma Nuñez</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Transformación de talentos en marca personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Vilma Nuñez y su experiencia en marca personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libros sobre desarrollo personal y marca personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Estrategias para construir una marca personal auténtica</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Estrategias de marketing personal</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Todos somos una marca personal, con los mismos derechos y posibilidades de desarrollarla
+Tras más de una década como empresaria y dueña de una marca personal exitosa, en De invisible a invencible la célebre instagrammer Vilma Núñez comparte sus conocimientos y experiencias, y nos sumerge en el fascinante y competitivo mundo de las marcas personales. Este libro es un material de referencia de incuestionable valor que va más allá del plano técnico y práctico e incursiona en el campo de las emociones, el crecimiento personal y la motivación. Porque ninguna buena acción en la vida, si tiene definido su propósito, escapa de los sentimientos humanos.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Vilma Núñez es CEO del Grupo Convierte Más y Business Marketing Advisor, y ocupa el cargo de rectora en la Universidad American Business. Es comunicadora de marketing, creadora de metodologías digitales, autora de libros y speaker internacional, y a través de sus consultorías, mentorías y formaciones ayuda a vender más a marcas y profesionales.
+ </Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>7f182d9c6a0b74adfe5a7e9130e180ab</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423437641.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>bca7f7082f4c96a13410e29c7151e9bc</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423437641.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20240605</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20240605</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20240605</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423437498</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20240605</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>10.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

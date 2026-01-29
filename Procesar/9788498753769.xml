@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0905Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788498753769_9788498753769</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788498753769</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788498753769</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormDetail>E201</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101B</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Gestión 2000</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>El mundo que viene</TitleText>
+                    <Subtitle>Descubre por qué las próximas décadas serán las más apasionantes de la Historia de la Humanidad</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Juan Martínez-Barea</PersonName>
+                <PersonNameInverted>Martínez-Barea, Juan</PersonNameInverted>
+                <BiographicalNote>Es Embajador para España de Singularity University (NASA Ames Park, Silicon Valley), una universidad disruptiva liderada por los gigantes tecnológicos NASA y Google.Juan es máster en Dirección de Empresas (MBA) del Massachusetts Institute of Technology (MIT), máster en Economía de la École Centrale Paris (Francia) e ingeniero industrial de la Universidad de Sevilla.Tras trabajar en empresas líderes mundiales como Abengoa y McKinsey &amp; Company, Juan Martínez-Barea lanzó en 1999 Creara, la primera aceleradora de nuevas empresas tecnológicas de España, y 50K, la primera competición de nuevas empresas del sur de Europa en colaboración con el MIT.A lo largo de su trayectoria profesional, ha trabajado con más de mil nuevas empresas tecnológicas, ha sido mentor de cientos de emprendedores tecnológicos y ha participado directamente en el lanzamiento de más de cien nuevas startups. Es pionero en el impulso de la innovación y la creación de empresas tecnológicas en España. Es además profesor, con más de quince años de experiencia, y director del área de innovación y creación de empresas del Instituto Internacional San Telmo, y director general de la Fundación Eduarda Justo, del Grupo Cosentino.Asimismo, es fundador y CEO de Universal Diagnostics, una startup de biomedicina y bioinformática con sedes en España y Silicon Valley, enfocada en el desarrollo de un test de sangre para la detección temprana de cáncer con la misión de salvar miles de vidas.</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>144</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>144</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>3425945</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>65195</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>419545</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS000000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJ</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS063000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJC</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>El mundo que viene</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Juan Martínez Barea</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>&lt;strong&gt;&lt;/strong&gt; Gestión 2000</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>comprar libro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Management</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Historia de la Humanidad</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>globalizació</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>hiperconectivida</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>futuro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>aceleración tecnológica</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>países emergentes</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>NASA</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Singularity University</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Todos convivimos con el profundo impacto que han ocasionado la globalización y la hiperconectividad y, en el futuro inmediato, se sumarán dos nuevas olas de cambio: la aceleración tecnológica -que en los próximos años explotará con toda su intensidad- y la irrupción de más de 4.000 millones de personas de los países emergentes. Estas megatendencias revolucionarán nuestra sociedad y modificarán radicalmente cada aspecto de nuestra vida.
+
+Como consecuencia de esta brutal transformación, la geografía pierde importancia: nunca antes ha sido menos importante dónde nace, crece y se desarrolla cada uno. Ésta es una maravillosa noticia para todos: en este mundo emergente, el entorno no limitará las posibilidades y oportunidades de progreso de cada persona; cada cual, viva donde viva, podrá competir con los mejores del mundo.
+
+En El mundo que viene, Juan Martínez-Barea explica por qué este cambio va a ser posible, analiza cómo será este maravilloso mundo -lleno de oportunidades para todos-, describe cómo son los grandes protagonistas que lo están construyendo y las revoluciones que están protagonizando, y propone un camino para que todos podamos potenciar el talento que llevamos dentro y transformarnos en los nuevos líderes mundiales para construir el mejor momento de la Historia de la Humanidad.
+«Juan nos hace asomarnos, mirar a lo lejos y sentir un tremendo vértigo ante un mundo que ya no evoluciona sino que se revoluciona exponencialmente como consecuencia de la vertiginosa rapidez de la innovación tecnológica.» Javier Rodríguez Zapatero, director general de Google España/Portugal/Turquía &amp; MENA
+«Martínez-Barea tiene una habilidad imprescindible para sobrevivir en el mundo que nos espera: saber distinguir la información relevante de la que no lo es. Su libro es un mapa de las carreteras que nos llevan al futuro. Imprescindible para no perderse.». José Antonio Marina, escritor y filósofo
+«No he conocido a nadie que se asome al futuro con tanta curiosidad, alegría y fuerza como Juan Martínez-Barea. Su síntesis es apasionante: las megatendencias lo están cambiando todo pero, al mismo tiempo, cada individuo, cada uno de nosotros, tiene hoy más capacidad que nunca para impactar en el mundo.» . Francisco Martínez-Cosentino, fundador y presidente del Grupo Cosentino </Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Es Embajador para España de Singularity University (NASA Ames Park, Silicon Valley), una universidad disruptiva liderada por los gigantes tecnológicos NASA y Google.Juan es máster en Dirección de Empresas (MBA) del Massachusetts Institute of Technology (MIT), máster en Economía de la École Centrale Paris (Francia) e ingeniero industrial de la Universidad de Sevilla.Tras trabajar en empresas líderes mundiales como Abengoa y McKinsey &amp; Company, Juan Martínez-Barea lanzó en 1999 Creara, la primera aceleradora de nuevas empresas tecnológicas de España, y 50K, la primera competición de nuevas empresas del sur de Europa en colaboración con el MIT.A lo largo de su trayectoria profesional, ha trabajado con más de mil nuevas empresas tecnológicas, ha sido mentor de cientos de emprendedores tecnológicos y ha participado directamente en el lanzamiento de más de cien nuevas startups. Es pionero en el impulso de la innovación y la creación de empresas tecnológicas en España. Es además profesor, con más de quince años de experiencia, y director del área de innovación y creación de empresas del Instituto Internacional San Telmo, y director general de la Fundación Eduarda Justo, del Grupo Cosentino.Asimismo, es fundador y CEO de Universal Diagnostics, una startup de biomedicina y bioinformática con sedes en España y Silicon Valley, enfocada en el desarrollo de un test de sangre para la detección temprana de cáncer con la misión de salvar miles de vidas.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>cedebf4d266eb23c0accbd0c6d5993fb</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788498753769.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>d4d552f9a46251770b2ef2ef8115c546</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788498753769.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Gestión 2000</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20140916</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20140916</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20140916</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788498753745</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20140916</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

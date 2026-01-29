@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0917Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788413442082_9788413442082</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788413442082</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788413442082</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Alienta</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>Sawubona</TitleText>
+                    <Subtitle>El secreto del verdadero éxito</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Cipri Quintas</PersonName>
+                <PersonNameInverted>Quintas, Cipri</PersonNameInverted>
+                <BiographicalNote>Cipri Quintas es empresario, conferenciante, consejero, formador in-company… pero sobre todo es el resultado de las maravillosas personas que forman parte de su vida.
+Empresario desde los 18, con 21 años inició su trayectoria en el mundo del ocio y la restauración: desde entonces ha abierto más de 25 locales. Actualmente es socio y fundador del Grupo Silk, dedicado a la hostelería, y en 2009 cofundó Valor de Ley, una de las agencias de marketing digital pioneras en España. Es, asimismo, fundador de Tesón, donde desarrolla su actividad como asesor y creador de sinergias entre empresas, especializado en áreas de personas, liderazgo y humanización de compañías. Es también business angel en proyectos de nuevas tecnologías.
+Considerado como uno de los mayores expertos de networking en habla hispana, con una agenda de más de 8.000 contactos que para él representan su mayor tesoro, se define como SEO de personas: conecta y posiciona a sus contactos, para que se ayuden y se complementen.
+Autor del bestseller El libro del Networking, que recoge su propia filosofía “Networking con corazón”. Muy involucrado en el tercer sector desde hace más de 30 años, es Presidente de la Fundación Alares, está en el consejo y en el patronato de varias fundaciones y ONGs. A lo largo de su trayectoria ha recibido más de 20 reconocimientos por su labor solidaria y social.</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>184</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>184</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>736335</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>29110</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>175441</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>SEL000000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>VS</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>SEL031000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>VSPD</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Sawubona</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>El secreto del verdadero éxito</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Editorial: Alienta Editorial</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Cipri Quintas Tomé</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Autoayuda</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Autoayuda y superación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Crecimiento personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Motivación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Colección Alienta</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>comprar libro</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Sawubona es un saludo en lengua zulú que usan las tribus de la región de Natal, en Sudáfrica. Su significado literal es "yo te veo", pero va mucho más allá: sirve para crear tribus unidas y fuertes, formadas por personas buenas y comprometidas con el bien común. Y conduce al verdadero éxito en la vida, que es rodearte de buenos amigos y dejar que estos te ayuden y te lleven en volandas cuando las cosas se tuercen.
+Cipri Quintas te anima a recuperar la sabiduría ancestral de las tribus y te explica cómo llevar el concepto Sawubona a tu interior, a tus relaciones y a tus negocios. Lo hace con su propio ejemplo, como los auténticos líderes, que ayudan e ilusionan.
+Un mensaje sencillo y rompedor que llegará a lo más profundo de tu ser, porque destila sinceridad, vulnerabilidad y humildad: los pilares en los que se cimenta esta obra y la filosofía de su autor.
+La felicidad está en darte a los demás y a la vida, invertir en el corazón de las personas que te rodean, ganarte su confianza y recorrer el camino a su lado. En no dejar de jugar nunca y basar tus relaciones en el amor y la generosidad. Porque una vida de éxito es aquella que deja un legado de bondad, y no hay milagros de por medio.
+La fuerza que lo hará posible está dentro de ti.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Cipri Quintas es empresario, conferenciante, consejero, formador in-company… pero sobre todo es el resultado de las maravillosas personas que forman parte de su vida.
+Empresario desde los 18, con 21 años inició su trayectoria en el mundo del ocio y la restauración: desde entonces ha abierto más de 25 locales. Actualmente es socio y fundador del Grupo Silk, dedicado a la hostelería, y en 2009 cofundó Valor de Ley, una de las agencias de marketing digital pioneras en España. Es, asimismo, fundador de Tesón, donde desarrolla su actividad como asesor y creador de sinergias entre empresas, especializado en áreas de personas, liderazgo y humanización de compañías. Es también business angel en proyectos de nuevas tecnologías.
+Considerado como uno de los mayores expertos de networking en habla hispana, con una agenda de más de 8.000 contactos que para él representan su mayor tesoro, se define como SEO de personas: conecta y posiciona a sus contactos, para que se ayuden y se complementen.
+Autor del bestseller El libro del Networking, que recoge su propia filosofía "Networking con corazón". Muy involucrado en el tercer sector desde hace más de 30 años, es Presidente de la Fundación Alares, está en el consejo y en el patronato de varias fundaciones y ONGs. A lo largo de su trayectoria ha recibido más de 20 reconocimientos por su labor solidaria y social.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>a66342e9acf6c917537742efd0306d0d</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788413442082.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>afca81e61baed464c32886f30b93269b</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788413442082.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Alienta Editorial</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20221116</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20221116</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20221116</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788413441696</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788413443614</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788416928149</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788416928415</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20221116</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>8.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

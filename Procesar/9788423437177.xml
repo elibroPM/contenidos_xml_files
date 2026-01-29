@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0923Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788423437177_9788423437177</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788423437177</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788423437177</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Deusto</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>La revolución multigeneracional</TitleText>
+                    <Subtitle>Cómo la demografía y la tecnología transformarán el aprendizaje, el trabajo y el consumo, a cualquier edad</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Mauro Guillén</PersonName>
+                <PersonNameInverted>Guillén, Mauro</PersonNameInverted>
+                <BiographicalNote>Mauro Guillén es titular de la cátedra Zandman de Gestión Internacional en la Wharton School de la Universidad de Pensilvania. Doctor en Sociología por la Universidad de Yale y en Economía Política por la Universidad de Oviedo. Su investigación actual se centra en la internacionalización de la empresa y en los efectos de la globalización en los patrones de organización y en la difusión de las innovaciones y las crisis.
+Pertenece al patronato de la Fundación Princesa de Asturias, es miembro del consejo asesor de la Escuela de Finanzas Aplicadas (Grupo Analistas) y participa en grupos asesores del Foro Económico Mundial. Es también director de la Cambridge Judge Business School y miembro honorario del Queen’s College, en la Universidad de Cambrigde.
+Es autor y coautor de numerosos libros, entre ellos El auge de la empresa multinacional española (Marcial Pons, 2006), Santander, el banco (LID, 2007), La disciplinada belleza de lo mecánico (Modus Laborandi, 2009), Una nueva época (Galaxia Gutenberg, 2012) y Las nuevas multinacionales (Ariel, 2011). En Deusto ha publicado 2030 (2020).</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>B06</ContributorRole>
+                <PersonName>Nadia Khalil Tolosa</PersonName>
+                <PersonNameInverted>Khalil Tolosa, Nadia</PersonNameInverted>
+                <BiographicalNote>Nadia Khalil Tolosa es doctora en Ciencia Política por la Universidad Autónoma de Madrid (UAM). Se licenció en Traducción e Interpretación en la Universitat Jaume I y, posteriormente, en Ciencias Políticas y de la Administración en la Universitat de València. Cuenta con un máster en Democracia y Gobierno (UAM), cursado con el programa de posgrado de la Fundación La Caixa. Es profesora en la Universidad Internacional de Valencia e investigadora y colaboradora honorífica de la Universidad Rey Juan Carlos. También trabaja como traductora. Su última obra traducida es La sombra de la duda, una obra de teatro inédita de Edith Wharton.</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Language>
+                <LanguageRole>02</LanguageRole>
+                <LanguageCode>eng</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>304</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>304</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>1296349</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>98994</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>659891</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>SOC026000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>JHB</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>SCI075000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>PDR</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libros de Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libros de ediciones Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libros de ediciones Deusto sobre actualidad</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libros de Deusto sobre problemas multigeneracionales</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de Mauro Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro escrito por Mauro Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de Mauro F. Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de análisis de Mauro Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de tendencias de Mauro Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de pensamiento original de Mauro Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de experto en economía de Mauro Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de análisis de la Wharton School por Mauro Guillén</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Libro de sociología por Mauro Guillén</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>La nueva fuerza generacional ya no tiene que ver con la edad
+En el mundo contemporáneo, tanto la aceleración de las megatendencias como el aumento de la longevidad y la disrupción de la tecnología están transformando la existencia tal y como la conocemos. Nuestra vida está tradicionalmente organizada en cuatro etapas: juego, estudio, trabajo y jubilación, según un modelo heredado de la segunda mitad del siglo xix. Esto está cambiando.
+En La revolución multigeneracional, el superventas experto en análisis de tendencias económicas Mauro Guillén argumenta que los términos para referirse a las sucesivas generaciones están anticuados. Categorías como Boomers, Gen X, Millennials o Gen Z sólo sirven para encasillarnos en grupos rígidos y fases vitales estancas, e impiden que las personas alcancen su máximo potencial.
+Actualmente hay ocho generaciones conviviendo en un mismo tiempo y espacio, algo que no había ocurrido antes en la historia de la humanidad. Es una nueva realidad multigeneracional, que no sólo cambiará la manera de entender la jubilación o la educación. También afectará a los jóvenes que ingresen en el mercado laboral, pues las empresas contratarán de una forma distinta.
+Guillén, uno de los pensadores más originales del momento, nos descubre en este libro a los «perennes», una nueva fuerza de trabajo que ya no está encorsetada por las generaciones, de modo que los individuos no tienen que enfrentarse entre sí ni por su edad ni por su experiencia. La revolución multigeneracional libera a las personas de las limitaciones del modelo secuencial de vida, y equilibra el campo de juego para que todos tengan la oportunidad de vivir plenamente. Serán los «perennes» los encargados de impulsar una era de innovación que traerá cambios culturales, organizativos y políticos profundos.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Mauro Guillén es titular de la cátedra Zandman de Gestión Internacional en la Wharton School de la Universidad de Pensilvania. Doctor en Sociología por la Universidad de Yale y en Economía Política por la Universidad de Oviedo. Su investigación actual se centra en la internacionalización de la empresa y en los efectos de la globalización en los patrones de organización y en la difusión de las innovaciones y las crisis.
+Pertenece al patronato de la Fundación Princesa de Asturias, es miembro del consejo asesor de la Escuela de Finanzas Aplicadas (Grupo Analistas) y participa en grupos asesores del Foro Económico Mundial. Es también director de la Cambridge Judge Business School y miembro honorario del Queen's College, en la Universidad de Cambrigde.
+Es autor y coautor de numerosos libros, entre ellos El auge de la empresa multinacional española (Marcial Pons, 2006), Santander, el banco (LID, 2007), La disciplinada belleza de lo mecánico (Modus Laborandi, 2009), Una nueva época (Galaxia Gutenberg, 2012) y Las nuevas multinacionales (Ariel, 2011). En Deusto ha publicado 2030 (2020).</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>daca307e7154a5b8d73ad0bce65f3eca</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423437177.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>fa3062d31980bf8896748c46b4b9e0cf</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423437177.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20240313</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20240313</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20240313</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423436927</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423431922</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423432059</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20240313</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>11.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

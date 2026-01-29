@@ -1,0 +1,144 @@
+═══════════════════════════════════════════════════════════════════
+          CONSOLIDADOR DE ARCHIVOS XML ONIX
+          INSTRUCCIONES DE USO
+═══════════════════════════════════════════════════════════════════
+
+✨ ¡BIENVENIDA! Este programa consolida archivos XML automáticamente.
+
+
+🚀 CÓMO USAR (MUY FÁCIL):
+
+1️⃣  Haz DOBLE CLIC en:
+    📂 Consolidador_XML.exe
+
+2️⃣  Se abrirá una ventana con botones.
+    Presiona: "📁 Abrir carpeta 'Procesar'"
+
+3️⃣  Copia TODOS los archivos XML que recibiste
+    en esa carpeta que se abrió.
+
+4️⃣  Regresa a la ventana del programa.
+    Presiona: "▶️ Consolidar Archivos XML"
+
+5️⃣  Espera unos segundos...
+    Verás el progreso en pantalla.
+
+6️⃣  Cuando termine, verás un mensaje:
+    "¡Archivos consolidados exitosamente!"
+
+7️⃣  Presiona: "📂 Ver archivos procesados"
+    Ahí está tu archivo XML consolidado.
+
+8️⃣  Abre ese archivo en OnixEdit y exporta a CSV
+    como siempre lo haces.
+
+
+═══════════════════════════════════════════════════════════════════
+
+📁 ¿QUÉ ES CADA CARPETA?
+
+📂 Procesar/
+   → Aquí colocas los archivos XML originales
+   → Puedes poner cuantos quieras
+   → El programa los lee pero NO los borra
+
+📂 Procesados/
+   → Aquí aparecen los archivos consolidados
+   → Cada archivo tiene fecha y hora en el nombre
+   → Ejemplo: consolidado_20251230_143025.xml
+
+📂 Samples/
+   → Archivos de ejemplo para probar
+   → Puedes probar el programa con estos archivos
+   → NO borres esta carpeta
+
+
+═══════════════════════════════════════════════════════════════════
+
+💡 CONSEJOS ÚTILES:
+
+✅ Puedes procesar 1 o 1000 archivos a la vez
+✅ El programa detecta automáticamente ONIX 2.1 y 3.0
+✅ Los archivos originales NO se borran ni modifican
+✅ Cada vez que ejecutas el programa crea un archivo nuevo
+✅ NO necesitas instalar nada adicional, solo usa el .exe
+
+
+═══════════════════════════════════════════════════════════════════
+
+🧪 PRUEBA EL PROGRAMA:
+
+Si quieres probar que funcione:
+
+1. Copia los archivos de la carpeta "Samples/"
+2. Pégalos en la carpeta "Procesar/"
+3. Ejecuta el programa (doble clic en Consolidador_XML.exe)
+4. Presiona "Consolidar Archivos XML"
+5. Revisa la carpeta "Procesados/"
+
+¡Deberías ver un archivo consolidado con todos los ejemplos!
+
+
+═══════════════════════════════════════════════════════════════════
+
+❓ PROBLEMAS COMUNES:
+
+Problema: El programa no abre
+Solución:
+   • Asegúrate de hacer doble clic en el archivo .exe
+   • Si Windows dice "Archivo no reconocido", haz clic en
+     "Más información" y luego "Ejecutar de todas formas"
+
+Problema: Dice "No se encontraron archivos XML"
+Solución:
+   • Verifica que copiaste los archivos en "Procesar/"
+   • Asegúrate que los archivos terminen en .xml
+
+Problema: Los archivos se ven mal en OnixEdit
+Solución:
+   • Esto no debería pasar con la versión actual
+   • Si ocurre, contacta a soporte técnico
+   • Puede ser un problema con los archivos originales
+
+
+═══════════════════════════════════════════════════════════════════
+
+⚙️ ARCHIVOS IMPORTANTES:
+
+📄 Consolidador_XML.exe
+   → El programa principal (HAZ DOBLE CLIC AQUÍ)
+
+📄 consolidar_xml.py
+   → Archivo necesario (NO BORRES)
+
+📄 INSTRUCCIONES SIMPLES.txt
+   → Este archivo con las instrucciones
+
+
+⚠️  NO BORRES ningún archivo de esta carpeta
+
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 RESUMEN RÁPIDO:
+
+   1. Doble clic en Consolidador_XML.exe
+   2. Copiar archivos XML a "Procesar/"
+   3. Presionar botón "Consolidar"
+   4. Obtener resultado en "Procesados/"
+   5. Abrir en OnixEdit
+
+
+═══════════════════════════════════════════════════════════════════
+
+📧 SOPORTE:
+
+Si tienes problemas o preguntas, contacta al equipo de desarrollo.
+
+
+═══════════════════════════════════════════════════════════════════
+
+              ¡MUCHAS GRACIAS POR USAR ESTE PROGRAMA!
+              Hecho con ❤️ para hacer tu trabajo más fácil
+
+═══════════════════════════════════════════════════════════════════

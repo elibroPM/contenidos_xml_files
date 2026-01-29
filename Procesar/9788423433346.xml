@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0924Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788423433346_9788423433346</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788423433346</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788423433346</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Deusto</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>Piénsalo otra vez</TitleText>
+                    <Subtitle>El poder de saber lo que no sabes (Edición española)</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Adam Grant</PersonName>
+                <PersonNameInverted>Grant, Adam</PersonNameInverted>
+                <BiographicalNote>Adam Grant es psicólogo organizacional y profesor en la Escuela Wharton de la Universidad de Pensilvania, donde ha sido el docente mejor valorado durante varios años consecutivos. Sus estudios abordan la manera de encontrar motivación y sentido y llevar vidas más generosas y creativas. Conferenciante y consultor, entre sus clientes se encuentran Google, la NBA, Bridgewater y la Fundación Gates.
+Ha sido considerado uno de los diez pensadores de management más influyentes del mundo, uno de los 40 menores de 40 de Fortune y Joven Líder Global del Foro Económico Mundial. Escribe en The New York Times y presenta el pódcast de TED WorkLife with Adam Grant.
+Es autor de cuatro libros de éxito mundial: Dar y recibir (Gestión 2000, 2014), Originales (Paidós, 2017), Piénsalo otra vez (Deusto, 2022) y Potencial oculto, traducido a 35 idiomas y bestseller número 1 de la lista de The New York Times.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>B06</ContributorRole>
+                <PersonName>Alexandre Casanovas López</PersonName>
+                <PersonNameInverted>Casanovas López, Alexandre</PersonNameInverted>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Language>
+                <LanguageRole>02</LanguageRole>
+                <LanguageCode>eng</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>368</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>368</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>4208351</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>108547</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>735621</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS071000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJMB</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>SEL027000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>VSC</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Piénsalo otra vez</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>El poder de saber lo que no sabes</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Adam Grant</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Autoayuda</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Inteligencia emocional</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Empresa</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Desarrollo personal / Coaching</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Liderazgo y Management</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Colección Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>comprar libro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Dar y recibir</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text> En nuestra vida cotidiana,  preferimos la comodidad de la convicción a la incomodidad de la duda y preferimos escuchar las opiniones que nos hacen sentir bien a las ideas que nos obligan a reflexionar.  
+ Vemos el desacuerdo como una amenaza personal, en lugar de una oportunidad para aprender, y nos rodeamos de gente con la que estamos de acuerdo, cuando deberíamos acercarnos a quienes ponen en duda nuestras certezas. Pensamos como predicadores que defienden creencias sagradas o como políticos en campaña que buscan la aprobación de los demás, pero no como científicos en busca de la verdad. 
+ Este libro trata del valor de reconsiderar las cosas.  Muchas veces, consideramos que la inteligencia es la capacidad de pensar y aprender. Pero en un mundo tan cambiante como el actual hay habilidades cognitivas más importantes: la capacidad de repensar y de desaprender. 
+ Porque la inteligencia no es la solución. Y tal vez sea una maldición: es posible que quienes son buenos pensando sean malos repensando; que cuanto más brillantes seamos, más ciegos estemos ante nuestras limitaciones.   
+ El psicólogo Adam Grant es un experto en abrir las mentes de los demás. Su consejo: habla como si tuvieras razón y escucha como si estuvieras equivocado. Este libro explica cómo. </Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Adam Grant es psicólogo organizacional y profesor en la Escuela Wharton de la Universidad de Pensilvania, donde ha sido el docente mejor valorado durante varios años consecutivos. Sus estudios abordan la manera de encontrar motivación y sentido y llevar vidas más generosas y creativas. Conferenciante y consultor, entre sus clientes se encuentran Google, la NBA, Bridgewater y la Fundación Gates.
+Ha sido considerado uno de los diez pensadores de management más influyentes del mundo, uno de los 40 menores de 40 de Fortune y Joven Líder Global del Foro Económico Mundial. Escribe en The New York Times y presenta el pódcast de TED WorkLife with Adam Grant.
+Es autor de cuatro libros de éxito mundial: Dar y recibir (Gestión 2000, 2014), Originales (Paidós, 2017), Piénsalo otra vez (Deusto, 2022) y Potencial oculto, traducido a 35 idiomas y bestseller número 1 de la lista de The New York Times.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>d21ae73dfd4610a68b171d7c9bd957cd</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423433346.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>dff1b5b18ad4f582862dd3fcaa6c12a1</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423433346.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20220112</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20220112</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20220112</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES US</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423432905</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423437726</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423437870</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788449333965</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788449334016</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20220112</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>10.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>12.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>USD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>US</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

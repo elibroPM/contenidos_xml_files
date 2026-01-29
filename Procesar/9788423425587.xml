@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0906Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788423425587_9788423425587</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788423425587</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788423425587</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Deusto</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>La pizarra de José María O'Kean</TitleText>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>José María O'Kean</PersonName>
+                <PersonNameInverted>O'Kean, José María</PersonNameInverted>
+                <BiographicalNote>José María O'Kean es catedrático de economía aplicada y profesor en la Universidad Pablo de Olavide de Sevilla desde 1997 y en el IE Business School desde 1991. Ha sido senior associate member del St. Antony’s College de la Universidad de Oxford e investigador visitante en la J.F. Kennedy School de la Universidad de Harvard. Sus intereses por la investigación se centran en el análisis de la competitividad empresarial y la creación de valor, el entorno macroeconómico y los cambios sociales, el estudio de los distintos componentes de la función empresarial y el impacto económico de las TICs y la economía digital en la sociedad postcrisis. Ha publicado artículos de opinión en Expansión, Cinco Días, El País, ABC y El Mundo. Colaborador habitual en el Economy Weblog del IE Business School, imparte numerosas conferencias sobre la crisis financiera y su impacto en la economía. Es autor de numerosos libros y artículos de investigación, así como de varias ediciones de un manual de economía sobre el Entorno Económico de los Negocios que se imparte en universidades y escuelas de negocios de diversos países. También colabora comentando la actualidad económica en programas de radio y televisión como Espejo Público, Más Vale Tarde o La Sexta Noche.</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>208</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>208</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>1067153</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>50411</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>325609</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS069000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KC</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>La pizarra de José María O'Kean</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Las 10 cuestiones claves para entender la economía</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>José María O’Kean</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Economía</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>La pizarra de Juan Ramón Rallo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>La pizarra de Daniel Lacalle</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>España</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>actualidad nacional</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>paradigmas</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>mercado de trabajo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>crisis</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>desigualdades</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Si hubiera que elegir solamente un libro para entender de forma clara y sencilla las cuestiones claves de la economía en general y de la situación económica española en particular, sería sin duda éste. El economista José María O'Kean nos explica, siempre teniendo la crisis económica como telón de fondo, todo lo que debemos saber sobre una materia desconocida para la mayoría de nosotros.
+
+O'Kean describe las principales corrientes de pensamiento y sistemas económicos existentes, su evolución y la aparición de nuevas alternativas a las democracias liberales, como son el capitalismo de Estado de China y Singapur, el capitalismo oligárquico de Rusia o el populismo radical en países latinoamericanos.
+
+Asimismo, aclara conceptos fundamentales para entender cómo se crea riqueza y la diferencia entre dinero, capital y renta, así como entre agentes productivos y figuras productivas.
+
+En los capítulos dedicados específicamente a la crisis, analiza cómo funcionaba el mundo antes y cómo funciona ahora, haciendo especial hincapié en el cambio de modelo económico de China. También reflexiona sobre el origen de la crisis y sobre cómo los diferentes países han salido de ella. En el caso de España, Portugal o Grecia, con fuertes problemas de competitividad y que han necesitado de ayuda externa, nos exhorta a cambiar el modelo productivo, evitar el endeudamiento de familias, empresas y gobiernos, y estudiar una nueva manera de implementar los planes de estabilización económica.
+
+Para cerrar, esboza cuáles serían las líneas estratégicas para un nuevo modelo de crecimiento que nos permita afrontar el futuro con niveles de renta más elevados, un descenso de la tasa de paro y de la desigualdad, y lograr con ello un nuevo ciclo de prosperidad en un entorno sostenible a largo plazo.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>José María O'Kean es catedrático de economía aplicada y profesor en la Universidad Pablo de Olavide de Sevilla desde 1997 y en el IE Business School desde 1991. Ha sido senior associate member del St. Antony's College de la Universidad de Oxford e investigador visitante en la J.F. Kennedy School de la Universidad de Harvard. Sus intereses por la investigación se centran en el análisis de la competitividad empresarial y la creación de valor, el entorno macroeconómico y los cambios sociales, el estudio de los distintos componentes de la función empresarial y el impacto económico de las TICs y la economía digital en la sociedad postcrisis. Ha publicado artículos de opinión en Expansión, Cinco Días, El País, ABC y El Mundo. Colaborador habitual en el Economy Weblog del IE Business School, imparte numerosas conferencias sobre la crisis financiera y su impacto en la economía. Es autor de numerosos libros y artículos de investigación, así como de varias ediciones de un manual de economía sobre el Entorno Económico de los Negocios que se imparte en universidades y escuelas de negocios de diversos países. También colabora comentando la actualidad económica en programas de radio y televisión como Espejo Público, Más Vale Tarde o La Sexta Noche.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>03f20dcf90627d3a4875fcedfe673e83</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423425587.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>058887587b9f8ffeb2cad9a0113465e3</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423425587.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20160524</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20160524</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20160524</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423424917</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20160524</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

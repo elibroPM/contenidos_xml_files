@@ -1,0 +1,768 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0918Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788413441436_9788413441436</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788413441436</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788413441436</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Alienta</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>Superahorradores</TitleText>
+                    <Subtitle>Un método innovador para ahorrar, ganar más dinero y vivir mejor</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Richard Gracia Anso</PersonName>
+                <PersonNameInverted>Gracia Anso, Richard</PersonNameInverted>
+                <BiographicalNote>Richard Gracia es un referente en emprendimiento e inversión; su especialidad es la creación de nuevos negocios y fuentes de ingreso para generar más dinero. Actualmente es socio y consejero en varias compañías, profesor en diversas escuelas de negocio, inversor inmobiliario y coach financiero. A lo largo de su carrera profesional ha sido director en múltiples empresas, se ha formado en inversión en bolsa y en inversión inmobiliaria.
+Richard Gracia y Diego Gracia son dos hermanos con un objetivo común: ayudarnos a ser más ricos. Atraídos desde pequeños por el mundo de las finanzas, acumularon lecturas, cursos y experiencias y comprobaron que, al aplicar lo aprendido en su día a día, su capacidad de ahorro y su calidad de vida mejoraban de forma asombrosa. Deseosos de compartir su descubrimiento y acercar los conocimientos financieros básicos al público general, escribieron el bestsellerEl Método RICO.
+https://www.instagram.com/elmetodorico/
+https://www.facebook.com/elmetodorico/</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Diego Gracia Anso</PersonName>
+                <PersonNameInverted>Gracia Anso, Diego</PersonNameInverted>
+                <BiographicalNote>Diego Gracia es especialista en optimizar el uso del dinero; ha experimentado todo tipo de métodos de ahorro e inversión hasta obtener el máximo rendimiento a cada euro que cae en sus manos. Actualmente es asesor financiero, inversor inmobiliario y coach en finanzas personales y educación financiera.
+Richard Gracia y Diego Gracia son dos hermanos con un objetivo común: ayudarnos a ser más ricos. Atraídos desde pequeños por el mundo de las finanzas, acumularon lecturas, cursos y experiencias y comprobaron que, al aplicar lo aprendido en su día a día, su capacidad de ahorro y su calidad de vida mejoraban de forma asombrosa. Deseosos de compartir su descubrimiento y acercar los conocimientos financieros básicos al público general, escribieron el bestsellerEl Método RICO.
+https://www.instagram.com/elmetodorico/
+https://www.facebook.com/elmetodorico/</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>232</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>232</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>508603</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>49400</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>311769</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS050000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>VSB</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS044000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KCC</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libros</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Superahorradores</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>super ahorradores</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>superaorradores</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Un método innovador para ahorrar</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>ganar más dinero y vivir mejor</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Editorial: Alienta Editorial</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Richard Gracia y Diego Gracia</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Autoayuda</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Crecimiento personal</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Economía</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>General economía</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Inversión y finanzas</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Colección Alienta</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Consigue ingresos extra</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>reduce tus gastos</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>ahorra más y optimiza tus finanzas de manera sencilla</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>fin de mes</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>ahorrar</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>invertir</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>método rico</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>metodo rico</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>negocios y economía</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>finanzas personales</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>¿Te resulta difícil llegar a fin de mes? ¿Eres incapaz de ahorrar regularmente? ¿Estás cansado de vivir para trabajar en vez de trabajar para vivir? ¿Imaginas cómo sería tu vida si consiguieras ahorrar más cada mes, invertir y alcanzar tus sueños?
+Superahorradores es el último libro de Diego y Richard Gracia, autores del bestseller internacional El Método RICO con más de 10.000 unidades vendidas en todo el mundo.
+Los autores de esta guía son dos profesionales de las finanzas, el ahorro y la inversión que asesoran a empresas y dan cursos a particulares. Y han comprobado en sus múltiples formaciones que la mayoría de la gente no tiene ni el conocimiento, ni la mentalidad ni las herramientas necesarias para ahorrar e invertir con éxito, y se han propuesto compartir su sabiduría.
+En su nuevo libro te enseñan una serie de métodos innovadores, desconocidos por la mayoría de la gente, que te ayudarán a reducir tus gastos radicalmente y ahorrar miles de euros más al año, sin perder calidad de vida.
+A lo largo de su nueva obra exponen estos métodos que ellos mismos han aplicado durante años y que les han ayudado a generar dinero extra para sus negocios, empresas e inversiones. Este conjunto de técnicas te permitirá alcanzar una capacidad de ahorro e inversión mensual muy superior a la que tienes actualmente.
+El saber que no solo llegas a fin de mes, sino que además consigues ahorrar todos los meses una buena cantidad de dinero para empezar a invertir y alcanzar tus objetivos, te aporta una tranquilidad y un bienestar inigualables.
+Gracias a Superahorradores aprenderás fórmulas que hasta ahora desconocías y que te permitirán ahorrar más de 1.000€ al mes de forma sostenible.
+En este libro aprenderás a:
+- Compensar los gastos de tu vivienda de tal forma que consigas vivir prácticamente gratis.
+- Utilizar tu vehículo como un activo para que puedas ganar dinero con él en lugar de ser un pozo sin fondo para tu economía.
+- Reducir hasta en un 50% tus gastos de manera divertida y motivadora para llegar a convertirte en un maestro del ahorro.
+- Sacar partido a tus hobbies para que, en vez de suponer un gasto, se conviertan en una fuente de ingresos para ti.
+- Invertir en ti y en tu futuro. Esto te ayudará a aumentar tus ingresos y obtener rentabilidad de las inversiones que puedas empezar a realizar gracias al aumento exponencial de tu capacidad de ahorro.
+- Optimizar tus finanzas, de tal forma que seas capaz de controlar cada uno de tus gastos y logres coger las riendas de tu vida.
+Aplicando su metodología podrás ahorrar cientos de euros extra al mes. Esto te permitirá invertir miles de euros más al año. Gracias a esto lograrás que el dinero empiece a trabajar para ti.
+Estos son los métodos que utilizan las personas exitosas en sus inicios para maximizar su capacidad de ahorro, acumular un mayor capital y empezar a invertir de forma sostenible.
+Conseguir unas finanzas óptimas y adquirir unos buenos hábitos financieros es algo necesario para poder mejorar tu calidad de vida. Si no partes de aquí, te resultará imposible salir de la situación en la que te encuentras.
+En los tiempos que corren ahorrar parece cosa de magia. Pero aquí no hay magia o charlatanería, sino consejos, ejemplos y ejercicios para analizar tu capacidad de ahorro y métodos innovadores para aumentarla hasta límites insospechados.
+Tal vez haya algún término que no hayas oído jamás, como House Hacking o Batch Cooking, pero están contados con tal sencillez que pronto serás un auténtico Maestro del Ahorro. Además, el libro incluye un glosario y un decálogo del Superahorrador, así que no tienes excusa: ponte ahora mismo a leer… y a ahorrar.
+Con este libro no sólo empezarás a recortar gastos sin hacer grandes sacrificios, sino que aprenderás a generar más ingresos y a prepararte para cualquier crisis económica venidera. Y todo explicado de una forma original, clara y accesible.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Richard Gracia es un referente en emprendimiento e inversión; su especialidad es la creación de nuevos negocios y fuentes de ingreso para generar más dinero. Actualmente es socio y consejero en varias compañías, profesor en diversas escuelas de negocio, inversor inmobiliario y coach financiero. A lo largo de su carrera profesional ha sido director en múltiples empresas, se ha formado en inversión en bolsa y en inversión inmobiliaria.
+Richard Gracia y Diego Gracia son dos hermanos con un objetivo común: ayudarnos a ser más ricos. Atraídos desde pequeños por el mundo de las finanzas, acumularon lecturas, cursos y experiencias y comprobaron que, al aplicar lo aprendido en su día a día, su capacidad de ahorro y su calidad de vida mejoraban de forma asombrosa. Deseosos de compartir su descubrimiento y acercar los conocimientos financieros básicos al público general, escribieron el bestsellerEl Método RICO.
+https://www.instagram.com/elmetodorico/
+https://www.facebook.com/elmetodorico/Diego Gracia es especialista en optimizar el uso del dinero; ha experimentado todo tipo de métodos de ahorro e inversión hasta obtener el máximo rendimiento a cada euro que cae en sus manos. Actualmente es asesor financiero, inversor inmobiliario y coach en finanzas personales y educación financiera.
+Richard Gracia y Diego Gracia son dos hermanos con un objetivo común: ayudarnos a ser más ricos. Atraídos desde pequeños por el mundo de las finanzas, acumularon lecturas, cursos y experiencias y comprobaron que, al aplicar lo aprendido en su día a día, su capacidad de ahorro y su calidad de vida mejoraban de forma asombrosa. Deseosos de compartir su descubrimiento y acercar los conocimientos financieros básicos al público general, escribieron el bestsellerEl Método RICO.
+https://www.instagram.com/elmetodorico/
+https://www.facebook.com/elmetodorico/</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>8960b42ff6f9473b974c54732c202946</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788413441436.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>d555da3f7d3a4197d84684393a0d6912</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788413441436.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Alienta Editorial</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20220209</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20220209</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20220209</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>PR PS PT PW PY QA AD AE AF AG AI AL AM AN AO AR AS AT RE AU AW AZ RO BA BB RS BD BE RU BF BG RW BH BI BJ BM BN BO SA SB BR SC BS SD BT SE SG BW SH SI BY BZ SK SL SM SN SO CA SR CD ST CF SV CG CH CI SY SZ CK CL CM CN CO CR TC TD CU CV TG TH CY TJ CZ TM TN TO TR TT DE TV TW DJ TZ DK DM DO UA UG DZ EC US EE EG UY UZ VA ER VC ES ET VE VG VI VN VU FI FJ FK FM FO FR WF GA GB WS GD GE GF GH GI GL GM GN GP GQ GR GT GW GY HK HN HR HT YE HU ID YT IE IL IM IN IO ZA IQ IR IS IT ZM JE ZW JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NZ OM PA PE PF PG PH PK PL PM PN</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788413441306</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20220209</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>13099.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>ARS</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>AR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>15.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>AUD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>AU TV KI NF NR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>17.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>BGN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BG</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>74.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>BOB</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>57.90</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>BRL</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>13.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CAD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CA</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>9.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CHF</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CH LI</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>9900.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CLP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>42900.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>COP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>5499.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CRC</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>229.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CZK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CZ</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>69.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>DKK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>DK FO GL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>8.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PT AT BE SI SK CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>8.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>AD SM VA GP YT MC MQ PM</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>7.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>GBP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>GB</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>7.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>GBP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>VG GI IM IO JE</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>83.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>HKD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>HK</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3790.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>HUF</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>HU</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>939.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>INR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BT IN NP</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6.990</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>JOD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>JO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>1500</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>JPY</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>JP</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>14999.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>KRW</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>KR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>229.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>MXN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>MX</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>105.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>NOK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>NO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>16.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>NZD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CK NZ PN</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>37.90</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PEN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PE</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>619.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PHP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PH</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>39.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PLN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>74999.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PYG</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PY</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>47.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>RON</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>RO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>799.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>RUB</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>RU</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>105.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>SEK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>SE</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>13.98</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>SGD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>SG</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>330.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>TWD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>TW</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>USD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PR PS PW QA AE AF AG AI AL AM AN AO AS RE AW AZ BA BB RS BD BF RW BH BI BJ BM BN SA SB SC BS SD BW SH BY BZ SL SN SO SR CD ST CF SV CG CI SY CM CN TC TD CU CV TG TH TJ TM TN TO TR TT DJ TZ DM DO UA UG DZ EC EG UZ ER VC ET VE VI VN VU FJ FK FM WF GA WS GD GE GF GH GM GN GQ GT GW GY HN HT YE ID IL IQ IR IS ZM JM KE KG KH KM KN KP KW KY KZ LA LB LC LK LR LY MA MD MG MH MK ML MM MN MO MP MR MS MU MV MW MY MZ NC NE NG NI OM PA PF PG PK</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>9.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>USD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>US</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>419.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>UYU</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>UY</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>179.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>ZAR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>SZ ZA ZW LS NA</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0914Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788423412594_9788423412594</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788423412594</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788423412594</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Deusto</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>Gamestorming</TitleText>
+                    <Subtitle>83 juegos para innovadores, inconformistas y generadores del cambio</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Dave Gray</PersonName>
+                <PersonNameInverted>Gray, Dave</PersonNameInverted>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Sunni Brown</PersonName>
+                <PersonNameInverted>Brown, Sunni</PersonNameInverted>
+                <BiographicalNote>Es propietaria de BrightSpot Info Design, una empresa especializada en pensamiento visual.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>3</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>James Macanufo</PersonName>
+                <PersonNameInverted>Macanufo, James</PersonNameInverted>
+                <BiographicalNote>Consultor de XPLANE, ayuda a grandes empresas tecnológicas y a clientes gubernamentales a desarrollar sus planes de visión, estrategia y comunicación.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>4</SequenceNumber>
+                <ContributorRole>B06</ContributorRole>
+                <PersonName>Beatriz Benítez</PersonName>
+                <PersonNameInverted>Benítez, Beatriz</PersonNameInverted>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Language>
+                <LanguageRole>02</LanguageRole>
+                <LanguageCode>eng</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>328</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>328</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>11416507</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>72732</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>466567</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS001000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KF</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS071000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJMB</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>creativo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>creatividad</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>empresarial</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>comunicar</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>juegos</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>participación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>logros</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Crear un ambiente propicio para desarrollar la creatividad y la innovación es un enorme desafío en el ámbito empresarial. ¿Cómo puede generarlo en su empresa o en su equipo de trabajo? Seguramente la respuesta le sorprenda: jugando.
+
+Este libro presenta 83 juegos, a los cuales puede jugarse individualmente o en grupo, que le ayudarán a potenciar la creatividad, articular ideas, comunicar mejor y generar nuevos enfoques y estrategias.
+
+Los autores han clasificado las herramientas y las técnicas de algunos de los profesionales más innovadores del mundo y el resultado es Gamestorming: una colección de juegos única que activan la participación y la creatividad de los jugadores, al tiempo que posibilitan una mayor comunicación y cooperación entre los miembros del equipo. Este libro le ayudará a:
+
+• Superar los conflictos y aumentar la participación con juegos que potencian el trabajo en equipo.
+
+• Mejorar la colaboración y la comunicación con técnicas de pensamiento visual.
+
+• Promover la comprensión al ponerse en el lugar del cliente y experimentar lo mismo que el usuario.
+
+• Generar mejores ideas y en mayor cantidad, más rápidamente que nunca.
+
+• Acortar las reuniones y hacerlas más productivas.
+
+ 
+
+• Simular y explorar sistemas complejos, interacciones y dinámicas.
+
+• Detectar la raíz de un problema y encontrar los caminos que conduzcan hacia una solución.</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Es propietaria de BrightSpot Info Design, una empresa especializada en pensamiento visual.Consultor de XPLANE, ayuda a grandes empresas tecnológicas y a clientes gubernamentales a desarrollar sus planes de visión, estrategia y comunicación.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>a8c2a93f2b2a0982fc2988b7a6b1347d</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423412594.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>ec97bede48867b683bc1dada9494a258</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423412594.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20120313</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20120313</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20120313</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>PR SV UY FK HN CL PY MX DO CO GT BO ES VE CR PA AR CU PE NI EC GF</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423409662</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423425006</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20120313</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>7299.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>ARS</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>AR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>39.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>BOB</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>5500.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CLP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>22900.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>COP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>2999.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CRC</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>4.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>119.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>MXN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>MX</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>19.90</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PEN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PE</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>40499.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PYG</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PY</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>4.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>USD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PR SV FK HN DO GT VE PA CU NI EC GF</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>239.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>UYU</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>UY</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

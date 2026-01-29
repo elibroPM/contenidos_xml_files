@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0944Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788498752243_9788498752243</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788498752243</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788498752243</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101B</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Deusto</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>Obtenga el sí</TitleText>
+                    <Subtitle>El arte de negociar sin ceder</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>William Ury</PersonName>
+                <PersonNameInverted>Ury, William</PersonNameInverted>
+                <BiographicalNote>William Ury fue cofundador y director asociado del Harvard Negotiation Project. Durante más de tres décadas ha ejercido de asesor y mediador en conflictos bélicos, políticos y empresariales en Oriente Medio, los Balcanes, la Unión Soviética y Venezuela. Ha sido asesor de la Casa Blanca, imparte conferencias en todo el mundo y colabora en The New York Times, el Financial Times y la BBC,entre otros.
+Roger Fisher fue catedrático de Derecho en Harvard y dirigió el Harvard Negotiating Project. Bruce Patton, su colega, fue subdirector del programa. Juntos escribieron este manual, basado en investigaciones de Harvard. Su método sigue vigente tras más de veinte años y millones de copias vendidas.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Roger Fisher</PersonName>
+                <PersonNameInverted>Fisher, Roger</PersonNameInverted>
+                <BiographicalNote>Roger Fisher ocupa la cátedra Samuel Williston de la Facultad de Derecho de Harvard y fue cofundador y director del Harvard Negotiation Project. Es autor de varios de libros y miembro del consejo editorial de la Cambridge Review of International Affairs.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>3</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Bruce Patton</PersonName>
+                <PersonNameInverted>Patton, Bruce</PersonNameInverted>
+                <BiographicalNote>Bruce Patton fundó junto a Fisher y Ury el Harvard Negotiation Project, institución de la que fue director hasta el 2009. Es profesor de la Facultad de Derecho de Harvard y autor de numerosos libros y artículos sobre negociación.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>4</SequenceNumber>
+                <ContributorRole>B06</ContributorRole>
+                <PersonName>Nieves Cumbreras Pérez</PersonName>
+                <PersonNameInverted>Cumbreras Pérez, Nieves</PersonNameInverted>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Language>
+                <LanguageRole>02</LanguageRole>
+                <LanguageCode>eng</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>240</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>240</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>489679</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>66259</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>431374</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS001000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJMB</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS071000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJC</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Obtenga el sí</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro obtenga el sí</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>William ury</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Roger Fisher</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>bruce patton</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro obtenga el si el arte de negociar sin ceder</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro el arte de negociar sin ceder</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro de negociación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>el mejor libro de negociación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro de negociación</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libro técnicas de venta y negociación.</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Estás en pleno proceso de compra de una vivienda y quieres negociar las mejores condiciones. No sabes cómo pedirle a tu jefa un aumento de sueldo. Crees que convendría arreglar la fachada de tu edificio pero ningún vecino apoya la idea. Si has vivido alguna de estas situaciones recientemente y no has sabido cómo encararlas con éxito, este libro te interesa.
+40 años después de su publicación, Obtenga el sí continúa siendo una obra de referencia en el arte de la negociación. Sus autores, Roger Fisher y William Ury, son los responsables del Harvard Negotiation Project, la principal academia mundial dedicada al estudio de la resolución de conflictos.
+Estás ante un libro imprescindible para encarar cualquier tipo de negociación, ya sea profesional o personal. Aquí encontrarás métodos para lograr acuerdos en conflictos de cualquier índole: familiares, vecinales, empresariales, laborales e incluso políticos. En Obtenga el sí aprenderás a:
+
+- Diferenciar entre problemas y cuestiones personales
+- Centrarte en el interés mutuo y no en la posición de partida
+- Generar opiniones que se traduzcan en un consenso
+- Superar puntos de vista muy discrepantes
+Asimismo, encontrarás respuestas eficaces a las preguntas más habituales que surgen durante una negociación:
+
+- ¿Qué pasa cuando la otra parte tiene más poder?
+- ¿Qué sucede si no se presta a entrar al trapo?
+- ¿Cómo respondemos si echa mano del juego sucio? 
+Un libro imprescindible que no debería faltar en la biblioteca de toda persona interesada en la negociación y en la resolución de conflictos del día a día.
+ </Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>William Ury fue cofundador y director asociado del Harvard Negotiation Project. Durante más de tres décadas ha ejercido de asesor y mediador en conflictos bélicos, políticos y empresariales en Oriente Medio, los Balcanes, la Unión Soviética y Venezuela. Ha sido asesor de la Casa Blanca, imparte conferencias en todo el mundo y colabora en The New York Times, el Financial Times y la BBC,entre otros.
+Roger Fisher fue catedrático de Derecho en Harvard y dirigió el Harvard Negotiating Project. Bruce Patton, su colega, fue subdirector del programa. Juntos escribieron este manual, basado en investigaciones de Harvard. Su método sigue vigente tras más de veinte años y millones de copias vendidas.Roger Fisher ocupa la cátedra Samuel Williston de la Facultad de Derecho de Harvard y fue cofundador y director del Harvard Negotiation Project. Es autor de varios de libros y miembro del consejo editorial de la Cambridge Review of International Affairs.Bruce Patton fundó junto a Fisher y Ury el Harvard Negotiation Project, institución de la que fue director hasta el 2009. Es profesor de la Facultad de Derecho de Harvard y autor de numerosos libros y artículos sobre negociación.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>d32de39cf4e7a3033368ef447f52e676</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788498752243.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>b365b8e6b38e55588b899d80230808a6</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788498752243.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20120328</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20120328</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20120328</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423439164</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788498751031</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788498751079</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788498751925</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20120328</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

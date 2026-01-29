@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0906Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788423419111_9788423419111</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788423419111</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788423419111</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Deusto</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>#Podemos</TitleText>
+                    <Subtitle>Deconstruyendo a Pablo Iglesias</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>John Freddy Müller González</PersonName>
+                <PersonNameInverted>Müller González, John Freddy</PersonNameInverted>
+                <BiographicalNote>John Müller (Osorno, Chile, 1964) estudió Periodismo en la Pontificia Universidad Católica de Chile. Trabajó en el semanario chileno Hoy y fue corresponsal en Chile de Diario 16. A finales de la década de 1980 se trasladó a vivir a Madrid, donde participó en la fundación de La Gaceta de los Negocios y El Mundo. En este último diario ha sido, entre otros cargos, jefe de Internacional, subdirector de Economía y director adjunto. Durante un breve periodo dirigió El Universal de Caracas. En la actualidad es columnista en El Mundo.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>José Fernández Albertos</PersonName>
+                <PersonNameInverted>Fernández Albertos, José</PersonNameInverted>
+                <BiographicalNote>José Fernández-Albertos, es politólogo, investigador permanente en el Instituto de Políticas y Bienes Públicos del CSIC y autor del blog Piedras de Papel en eldiario.es.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>3</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Lorenzo Bernaldo de Quirós</PersonName>
+                <PersonNameInverted>Bernaldo de Quirós, Lorenzo</PersonNameInverted>
+                <BiographicalNote>Lorenzo Bernaldo de Quirós es presidente de la consultora Freemarket Corporate Intelligence. Es, asimismo, académico del Cato Institute, socio fundador del Instituto von Mises de Barcelona y miembro del Consejo Directivo de la Fundación Internacional para la Libertad, del Instituto de Estudios Estratégicos y del patronato de la Fundación Hermes.
+Ha sido  Director de Estudios Económicos del Círculo de Empresarios, de la Cámara de Comercio e Industria de Madrid, Asesor Económico Externo del Instituto de Estudios Económicos y Director de Relaciones Institucionales de la Confederación Española de Empresas del Metal.
+Sus columnas se han publicado en medios de comunicación como El Mundo, ABC, La Razón, El Economista, o Europa Press. En la actualidad escribe una columna semanal en Actualidad Económica y una colaboración mensual en La Vanguardia. Es autor de numerosas publicaciones de carácter económico y de diez libros, entre ellos, El Socialismo es el problema (1986), Proceso al Estado (1988,) El modelo económico español (Instituto de Estudios Económicos, 2005) y Por una derecha liberal (Deusto, 2015); y coautor de ¿Mercado o Estado? (Deusto, 2011), escrito junto a Jordi Sevilla.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>4</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Juan Ramón Rallo</PersonName>
+                <PersonNameInverted>Rallo, Juan Ramón</PersonNameInverted>
+                <BiographicalNote>Juan Ramón Rallo es doctor en Economía. En la actualidad, es decano de la Escuela de Grado de la Universidad de las Hespérides y profesor en la Universidad Francisco Marroquín y en la IE University.
+En Deusto se han publicado sus libros El liberalismo no es pecado (2011), Una alternativa liberal para salir de la crisis (2012), Una revolución liberal para España (2014), Contra la renta básica (2015), La pizarra de Juan Ramón Rallo (2016), Contra la Teoría Monetaria Moderna (2017), Liberalismo: los diez principios básicos del orden político liberal (2019) y Anti-Marx (2022).
+
+www.juanramonrallo.com</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>5</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Pablo R. Suanzes</PersonName>
+                <PersonNameInverted>R. Suanzes, Pablo</PersonNameInverted>
+                <BiographicalNote>Pablo Rodríguez Suanzes, es redactor de El Mundo y autor del blog Maven Trap (maventrap.es).</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>6</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Paloma Cuevas</PersonName>
+                <PersonNameInverted>Cuevas, Paloma</PersonNameInverted>
+                <BiographicalNote>Paloma Cuevas, es periodista de Libertad Digital y de Esradio.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>7</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Marisa Gallero</PersonName>
+                <PersonNameInverted>Gallero, Marisa</PersonNameInverted>
+                <BiographicalNote>Marisa Gallero, es periodista especializada en investigación y colaboradora en diversos medios (Interviú, El Mundo, Cuatro, eldiario.es).</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>8</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Esteban Hernández Jiménez</PersonName>
+                <PersonNameInverted>Hernández Jiménez, Esteban</PersonNameInverted>
+                <BiographicalNote>Esteban Hernández Jiménez es periodista y ensayista. Es corresponsal político en El Confidencial, medio en el que fue jefe de Opinión y licenciado en Derecho. Ha escrito en periódicos, como La Vanguardia o El Mundo, y en múltiples revistas culturales, como Ruta 66. En sus análisis se ha ocupado de desentrañar las nuevas tendencias políticas y los cambios sociales, prestando especial atención a aspectos como la geografía o las brechas económicas que fracturan las sociedades contemporáneas.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>9</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Fran Carrillo</PersonName>
+                <PersonNameInverted>Carrillo, Fran</PersonNameInverted>
+                <BiographicalNote>Fran Carrillo Guerrero, licenciado en Historia y en Periodismo, escritor de discursos, entrenador, asesor y consultor de comunicación política y empresarial, es director de La Fábrica de Discursos (www.lafabricadediscursos.com), una empresa que trabaja para diferentes partidos políticos y diversas organizaciones y colectivos profesionales, que le confían su éxito comunicativo y su talento persuasivo. Su eficaz forma de entrenar, adaptada a partir del método CREE &amp; DOOR, ideado por él mismo, le ha valido el reconocimiento de diferentes medios de comunicación y profesionales de la empresa y la política.Reconocido con el Premio Excelencia 2012 de la Universidad Carlos III de Madrid gracias a su labor profesional como consultor político, ha sido galardonado en Washington DC con el Victory Awards 2012 como Consultor del Año en la categoría de Comunicación y en Nueva York con el Victory Awards 2013 como Mejor Consultor de Medios.Fundador de la Escuela de Jóvenes Oradores y de la Sociedad de Debate de la Universidad Carlos III de Madrid, donde es profesor de Debate, Oratoria y Retórica, colabora habitualmente como analista político y articulista en prensa nacional e internacional.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>10</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Anna Grau</PersonName>
+                <PersonNameInverted>Grau, Anna</PersonNameInverted>
+                <BiographicalNote>Anna Grau es periodista y escritora. Ha sido corresponsal de ABC en Nueva York y comentarista política en Madrid de TV3 y el diario Avui, además de tertuliana en RTVE, la Sexta, Onda Cero, 13TV, Telemadrid, Castilla-La Mancha TV y otros medios. Es, además, autora del ensayo de investigación De cómo la CIA eliminó a Carrero Blanco y nos metió en Irak (2011).</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>208</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>208</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>750489</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>45455</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>292260</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>POL000000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>JP</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS063000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJC</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>#Podemos</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>John Müller</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Juan Ramón Rallo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Pablo Rodríguez Suanzes</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Fran Carrillo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>José Fernández-Albertos</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Anna Grau</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Marisa Gallero</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Economía</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Política</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Deusto</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Paloma Cuevas</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Esteban Hernández</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Lorenzo Bernaldo de Quirós</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>comprar libro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>historia</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>ideología</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>propuestas</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>política en Madrid</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>LAS RESPUESTAS A LAS DIEZ GRANDES PREGUNTAS SOBRE PODEMOS
+La noche del 25 de mayo de 2014 Podemos dio la gran sorpresa. Obtuvo 1.245.948 votos y cinco eurodiputados, convirtiéndose en la tercera fuerza política en Madrid y descuartizando electoralmente al Partido Socialista Obrero Español (PSOE), de donde salieron casi un tercio de los votos del nuevo partido.
+
+Pero ¿quiénes son? ¿Cuál es su historia? ¿Quién les votó? ¿Cuál es su ideología? ¿Qué proponen? ¿Sus propuestas económicas son viables? ¿Qué relación tienen con el chavismo venezolano? Éstas son algunas de las cuestiones que se han planteado los ciudadanos y a las que se da respuesta en las páginas de este libro.
+
+• ¿Quiénes son? La historia de Podemos, Pablo Rodríguez Suanzes
+
+• Pablo Iglesias, ¿el mejor alumno de Verstrynge?, Marisa Gallero
+
+• Podemos y el 15M, ¿de Sol a Bruselas?, Paloma Cuevas
+
+• La estrategia de comunicación, ¿clave del éxito de Podemos?, Fran Carrillo
+
+• ¿Por qué una campaña tan vieja como la de Podemos funcionó y por qué volverá a funcionar?, Esteban Hernández
+
+• ¿Quién votó a Podemos? Un análisis desde la sociología electoral, José Fernández-Albertos
+
+• El programa económico de Podemos: ¿Es viable?, Lorenzo Bernaldo de Quirós
+
+• La respuesta a la indignación ciudadana: ¿más o menos Estado?, Juan Ramón Rallo
+
+• El fenómeno Podemos: ¿por qué nadie supo verlo?, Anna Grau
+
+• ¿Y ahora, qué? El nuevo mapa político español tras la irrupción de Podemos, John Müller</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>John Müller (Osorno, Chile, 1964) estudió Periodismo en la Pontificia Universidad Católica de Chile. Trabajó en el semanario chileno Hoy y fue corresponsal en Chile de Diario 16. A finales de la década de 1980 se trasladó a vivir a Madrid, donde participó en la fundación de La Gaceta de los Negocios y El Mundo. En este último diario ha sido, entre otros cargos, jefe de Internacional, subdirector de Economía y director adjunto. Durante un breve periodo dirigió El Universal de Caracas. En la actualidad es columnista en El Mundo.José Fernández-Albertos, es politólogo, investigador permanente en el Instituto de Políticas y Bienes Públicos del CSIC y autor del blog Piedras de Papel en eldiario.es.Lorenzo Bernaldo de Quirós es presidente de la consultora Freemarket Corporate Intelligence. Es, asimismo, académico del Cato Institute, socio fundador del Instituto von Mises de Barcelona y miembro del Consejo Directivo de la Fundación Internacional para la Libertad, del Instituto de Estudios Estratégicos y del patronato de la Fundación Hermes.
+Ha sido  Director de Estudios Económicos del Círculo de Empresarios, de la Cámara de Comercio e Industria de Madrid, Asesor Económico Externo del Instituto de Estudios Económicos y Director de Relaciones Institucionales de la Confederación Española de Empresas del Metal.
+Sus columnas se han publicado en medios de comunicación como El Mundo, ABC, La Razón, El Economista, o Europa Press. En la actualidad escribe una columna semanal en Actualidad Económica y una colaboración mensual en La Vanguardia. Es autor de numerosas publicaciones de carácter económico y de diez libros, entre ellos, El Socialismo es el problema (1986), Proceso al Estado (1988,) El modelo económico español (Instituto de Estudios Económicos, 2005) y Por una derecha liberal (Deusto, 2015); y coautor de ¿Mercado o Estado? (Deusto, 2011), escrito junto a Jordi Sevilla.Juan Ramón Rallo es doctor en Economía. En la actualidad, es decano de la Escuela de Grado de la Universidad de las Hespérides y profesor en la Universidad Francisco Marroquín y en la IE University.
+En Deusto se han publicado sus libros El liberalismo no es pecado (2011), Una alternativa liberal para salir de la crisis (2012), Una revolución liberal para España (2014), Contra la renta básica (2015), La pizarra de Juan Ramón Rallo (2016), Contra la Teoría Monetaria Moderna (2017), Liberalismo: los diez principios básicos del orden político liberal (2019) y Anti-Marx (2022).
+
+www.juanramonrallo.comPablo Rodríguez Suanzes, es redactor de El Mundo y autor del blog Maven Trap (maventrap.es).Paloma Cuevas, es periodista de Libertad Digital y de Esradio.Marisa Gallero, es periodista especializada en investigación y colaboradora en diversos medios (Interviú, El Mundo, Cuatro, eldiario.es).Esteban Hernández Jiménez es periodista y ensayista. Es corresponsal político en El Confidencial, medio en el que fue jefe de Opinión y licenciado en Derecho. Ha escrito en periódicos, como La Vanguardia o El Mundo, y en múltiples revistas culturales, como Ruta 66. En sus análisis se ha ocupado de desentrañar las nuevas tendencias políticas y los cambios sociales, prestando especial atención a aspectos como la geografía o las brechas económicas que fracturan las sociedades contemporáneas.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>cfae33d3d56f95a003a238fa3abc698f</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423419111.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>2cef8e3b4dbc4c744e79c0a24d9020f6</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788423419111.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Deusto</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20140625</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20140625</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20140625</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>PR PS PT PW PY QA AD AE AF AG AI AL AM AN AO AR AS AT RE AU AW AZ RO BA BB RS BD BE RU BF BG RW BH BI BJ BM BN BO SA SB BR SC BS SD BT SE SG BW SH SI BY BZ SK SL SM SN SO CA SR CD ST CF SV CG CH CI SY SZ CK CL CM CN CO CR TC TD CU CV TG TH CY TJ CZ TM TN TO TR TT DE TV TW DJ TZ DK DM DO UA UG DZ EC US EE EG UY UZ VA ER VC ES ET VE VG VI VN VU FI FJ FK FM FO FR WF GA GB WS GD GE GF GH GI GL GM GN GP GQ GR GT GW GY HK HN HR HT YE HU ID YT IE IL IM IN IO ZA IQ IR IS IT ZM JE ZW JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NZ OM PA PE PF PG PH PK PL PM PN</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423419098</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423412969</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423418534</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423418992</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423419524</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423420773</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423420957</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423421077</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423422166</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423425051</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423426799</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423427161</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423427406</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423428502</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423428595</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423430406</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423430468</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423431601</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788423431717</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788499424002</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788499424132</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20140625</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>5899.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>ARS</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>AR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>AUD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>AU TV KI NF NR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>7.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>BGN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BG</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>34.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>BOB</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>25.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>BRL</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CAD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CA</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>4.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CHF</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CH LI</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>4500.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CLP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>17900.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>COP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>2399.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CRC</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>99.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>CZK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CZ</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>35.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>DKK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>DK FO GL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PT AT BE SI SK CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>AD SM VA GP YT MC MQ PM</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3.49</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>GBP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>GB</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3.49</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>GBP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>VG GI IM IO JE</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>38.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>HKD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>HK</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>1690.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>HUF</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>HU</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>419.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>INR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>BT IN NP</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3.490</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>JOD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>JO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>700</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>JPY</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>JP</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6999.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>KRW</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>KR</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>95.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>MXN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>MX</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>49.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>NOK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>NO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>7.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>NZD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>CK NZ PN</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>17.90</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>Z</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PEN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PE</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>279.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PHP</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PH</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>17.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PLN</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PL</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>32499.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>PYG</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PY</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>22.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>RON</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>RO</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>359.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>RUB</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>RU</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>45.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>SEK</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>SE</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>5.98</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>SGD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>SG</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>160.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>TWD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>TW</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>3.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>USD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>PR PS PW QA AE AF AG AI AL AM AN AO AS RE AW AZ BA BB RS BD BF RW BH BI BJ BM BN SA SB SC BS SD BW SH BY BZ SL SN SO SR CD ST CF SV CG CI SY CM CN TC TD CU CV TG TH TJ TM TN TO TR TT DJ TZ DM DO UA UG DZ EC EG UZ ER VC ET VE VI VN VU FJ FK FM WF GA WS GD GE GF GH GM GN GQ GT GW GY HN HT YE ID IL IQ IR IS ZM JM KE KG KH KM KN KP KW KY KZ LA LB LC LK LR LY MA MD MG MH MK ML MM MN MO MP MR MS MU MV MW MY MZ NC NE NG NI OM PA PF PG PK</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>4.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>USD</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>US</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>199.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>UYU</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>UY</CountriesIncluded>
+                    </Territory>
+                </Price>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>89.00</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>S</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>ZAR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>SZ ZA ZW LS NA</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>

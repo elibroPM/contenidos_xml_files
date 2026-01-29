@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+    <Header>
+        <Sender>
+            <SenderName>Bookwire GmbH</SenderName>
+            <ContactName>Bookwire GmbH</ContactName>
+            <EmailAddress>delivery@bookwire.de</EmailAddress>
+        </Sender>
+        <SentDateTime>20251127T0941Z</SentDateTime>
+        <MessageNote>-</MessageNote>
+        <DefaultLanguageOfText>ger</DefaultLanguageOfText>
+    </Header>
+    <Product>
+        <RecordReference>9788498753943_9788498753943</RecordReference>
+        <NotificationType>03</NotificationType>
+        <RecordSourceType>02</RecordSourceType>
+        <ProductIdentifier>
+            <ProductIDType>15</ProductIDType>
+            <IDValue>9788498753943</IDValue>
+        </ProductIdentifier>
+        <ProductIdentifier>
+            <ProductIDType>03</ProductIDType>
+            <IDValue>9788498753943</IDValue>
+        </ProductIdentifier>
+        <DescriptiveDetail>
+            <ProductComposition>00</ProductComposition>
+            <ProductForm>ED</ProductForm>
+            <ProductFormDetail>E101</ProductFormDetail>
+            <ProductFormFeature>
+                <ProductFormFeatureType>15</ProductFormFeatureType>
+                <ProductFormFeatureValue>101A</ProductFormFeatureValue>
+            </ProductFormFeature>
+            <PrimaryContentType>10</PrimaryContentType>
+            <EpubTechnicalProtection>01</EpubTechnicalProtection>
+            <EpubUsageConstraint>
+                <EpubUsageType>06</EpubUsageType>
+                <EpubUsageStatus>01</EpubUsageStatus>
+            </EpubUsageConstraint>
+            <Collection>
+                <CollectionType>10</CollectionType>
+                <TitleDetail>
+                    <TitleType>01</TitleType>
+                    <TitleElement>
+                        <TitleElementLevel>02</TitleElementLevel>
+                        <TitleText>Gestión 2000</TitleText>
+                    </TitleElement>
+                </TitleDetail>
+            </Collection>
+            <TitleDetail>
+                <TitleType>01</TitleType>
+                <TitleElement>
+                    <TitleElementLevel>01</TitleElementLevel>
+                    <TitleText>#Lidertarios</TitleText>
+                    <Subtitle>Creando imprendedores en la era digital</Subtitle>
+                </TitleElement>
+            </TitleDetail>
+            <Contributor>
+                <SequenceNumber>1</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Fernando Polo Hernanz</PersonName>
+                <PersonNameInverted>Polo Hernanz, Fernando</PersonNameInverted>
+                <BiographicalNote>Los hermanos Fernando y Juan Luis Polo suman largos años de experiencia en el mundo digital. En 1997, Juan Luis funda junto con su hermana Mari Cruz, Territorio creativo, una boutique creativa que al año se convierte en agencia interactiva. En 2000 Fernando se incorpora como socio y en 2002 deja su trabajo como consultor digital en PwC Consulting para cofundar un software de monitorización de foros online. En 2005 nace el blog de Territorio Creativo, uno de los blogs españoles más influyentes hoy en día en el ámbito profesional. En 2009 la compañía se refunda como agencia y consultora en el entorno de los medios sociales, y hoy tiene presencia en varios países y cuenta con más de cien trabajadores que ayudan a grandes organizaciones a orientarse en la nueva era digital. Fernando y Juan Luis son, además, profesores y ponentes en diversas escuelas de negocio y en congresos. Tras publicar #Socialholic: Todo lo que necesitas saber sobre marketing en medios sociales (Gestión 2000, 2012), éste es su segundo libro.</BiographicalNote>
+            </Contributor>
+            <Contributor>
+                <SequenceNumber>2</SequenceNumber>
+                <ContributorRole>A01</ContributorRole>
+                <PersonName>Juan Luis Polo Hernanz</PersonName>
+                <PersonNameInverted>Polo Hernanz, Juan Luis</PersonNameInverted>
+                <BiographicalNote>Los hermanos Fernando y Juan Luis Polo suman largos años de experiencia en el mundo digital. En 1997, Juan Luis funda junto con su hermana Mari Cruz, Territorio creativo, una boutique creativa que al año se convierte en agencia interactiva. En 2000 Fernando se incorpora como socio y en 2002 deja su trabajo como consultor digital en PwC Consulting para cofundar un software de monitorización de foros online. En 2005 nace el blog de Territorio Creativo, uno de los blogs españoles más influyentes hoy en día en el ámbito profesional. En 2009 la compañía se refunda como agencia y consultora en el entorno de los medios sociales, y hoy tiene presencia en varios países y cuenta con más de cien trabajadores que ayudan a grandes organizaciones a orientarse en la nueva era digital. Fernando y Juan Luis son, además, profesores y ponentes en diversas escuelas de negocio y en congresos. Tras publicar #Socialholic: Todo lo que necesitas saber sobre marketing en medios sociales (Gestión 2000, 2012), éste es su segundo libro.</BiographicalNote>
+            </Contributor>
+            <Language>
+                <LanguageRole>01</LanguageRole>
+                <LanguageCode>spa</LanguageCode>
+            </Language>
+            <Extent>
+                <ExtentType>08</ExtentType>
+                <ExtentValue>320</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>11</ExtentType>
+                <ExtentValue>320</ExtentValue>
+                <ExtentUnit>03</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>22</ExtentType>
+                <ExtentValue>2640831</ExtentValue>
+                <ExtentUnit>17</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>52306</ExtentValue>
+                <ExtentUnit>02</ExtentUnit>
+            </Extent>
+            <Extent>
+                <ExtentType>02</ExtentType>
+                <ExtentValue>344052</ExtentValue>
+                <ExtentUnit>01</ExtentUnit>
+            </Extent>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS000000</SubjectCode>
+            </Subject>
+            <Subject>
+                <MainSubject/>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJ</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>2024 Edition</SubjectSchemeVersion>
+                <SubjectCode>BUS063000</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+                <SubjectSchemeVersion>1.6</SubjectSchemeVersion>
+                <SubjectCode>KJC</SubjectCode>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>#Lidertarios</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Juan Luis Polo y Fernando Polo</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>&lt;strong&gt;&lt;/strong&gt; Gestión 2000</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Management</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>comprar libro</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>Creando imprendedores en la era digital</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>motivaciones</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>empresa abierta</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>autogestión</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>reflexiones</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>estructura jerárquica</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>libertad individual</SubjectHeadingText>
+            </Subject>
+            <Subject>
+                <SubjectSchemeIdentifier>20</SubjectSchemeIdentifier>
+                <SubjectHeadingText>#Socialholic</SubjectHeadingText>
+            </Subject>
+        </DescriptiveDetail>
+        <CollateralDetail>
+            <TextContent>
+                <TextType>03</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Como tantas empresas españolas, Territorio creativo, la agencia consultora de los hermanos Polo, tocó fondo con la crisis económica. Corría 2009, estaban al borde de la ruina y ni siquiera podían pagar los salarios de los empleados. Muchos en su situación habrían tirado la toalla, pero a los Polo les salió el #orgulloteceriano, apretaron los dientes y se dijeron que nunca más agacharían la cabeza ante un cliente.
+
+Cuatro años y varias reconversiones después, los «tecerianos», como les gusta llamar a los trabajadores de la comunidad cooperativa que es Territorio creativo, habían conseguido una remontada épica, pasando de tener cinco trabajadores a contar con cien. Este libro cuenta su historia.
+
+Asimismo, #Lidertarios expone una visión particular sobre cómo la tecnología afectará en el siglo XXI a las relaciones humanas y a los métodos de organización social. También muestra cómo podrían organizarse las empresas frente a esta nueva realidad.
+
+Pero #Lidertarios no es una obra académica ni teórica. Es un libro sobre un caso concreto y práctico. Un libro de management, liderazgo, cultura y organización corporativa que dispara ideas para gestionar empresas de una forma extraña. En sus páginas, los hermanos Polo defienden la necesidad de trastocar el management tradicional. De eliminar jefes, de perder el control, de dejar que los colaboradores tengan voz y voto y lideren sus propios proyectos. Es también una historia sobre el amor al trabajo, sobre vocaciones y voluntades, y sobre la importancia de las relaciones humanas por encima de cualquier otro activo empresarial</Text>
+            </TextContent>
+            <TextContent>
+                <TextType>12</TextType>
+                <ContentAudience>00</ContentAudience>
+                <Text>Los hermanos Fernando y Juan Luis Polo suman largos años de experiencia en el mundo digital. En 1997, Juan Luis funda junto con su hermana Mari Cruz, Territorio creativo, una boutique creativa que al año se convierte en agencia interactiva. En 2000 Fernando se incorpora como socio y en 2002 deja su trabajo como consultor digital en PwC Consulting para cofundar un software de monitorización de foros online. En 2005 nace el blog de Territorio Creativo, uno de los blogs españoles más influyentes hoy en día en el ámbito profesional. En 2009 la compañía se refunda como agencia y consultora en el entorno de los medios sociales, y hoy tiene presencia en varios países y cuenta con más de cien trabajadores que ayudan a grandes organizaciones a orientarse en la nueva era digital. Fernando y Juan Luis son, además, profesores y ponentes en diversas escuelas de negocio y en congresos. Tras publicar #Socialholic: Todo lo que necesitas saber sobre marketing en medios sociales (Gestión 2000, 2012), éste es su segundo libro.Los hermanos Fernando y Juan Luis Polo suman largos años de experiencia en el mundo digital. En 1997, Juan Luis funda junto con su hermana Mari Cruz, Territorio creativo, una boutique creativa que al año se convierte en agencia interactiva. En 2000 Fernando se incorpora como socio y en 2002 deja su trabajo como consultor digital en PwC Consulting para cofundar un software de monitorización de foros online. En 2005 nace el blog de Territorio Creativo, uno de los blogs españoles más influyentes hoy en día en el ámbito profesional. En 2009 la compañía se refunda como agencia y consultora en el entorno de los medios sociales, y hoy tiene presencia en varios países y cuenta con más de cien trabajadores que ayudan a grandes organizaciones a orientarse en la nueva era digital. Fernando y Juan Luis son, además, profesores y ponentes en diversas escuelas de negocio y en congresos. Tras publicar #Socialholic: Todo lo que necesitas saber sobre marketing en medios sociales (Gestión 2000, 2012), éste es su segundo libro.</Text>
+            </TextContent>
+            <SupportingResource>
+                <ResourceContentType>28</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>04</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>09b01016908cfc15eab1dc33e3011c6f</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788498753943.epub</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+            <SupportingResource>
+                <ResourceContentType>01</ResourceContentType>
+                <ContentAudience>00</ContentAudience>
+                <ResourceMode>03</ResourceMode>
+                <ResourceVersion>
+                    <ResourceForm>02</ResourceForm>
+                    <ResourceVersionFeature>
+                        <ResourceVersionFeatureType>06</ResourceVersionFeatureType>
+                        <FeatureValue>c0b3c6982f9886c5e1d29ebccdbf8091</FeatureValue>
+                    </ResourceVersionFeature>
+                    <ResourceLink>9788498753943.jpg</ResourceLink>
+                </ResourceVersion>
+            </SupportingResource>
+        </CollateralDetail>
+        <PublishingDetail>
+            <Publisher>
+                <PublishingRole>01</PublishingRole>
+                <PublisherName>Gestión 2000</PublisherName>
+                <Website>
+                    <WebsiteRole>01</WebsiteRole>
+                    <WebsiteLink>https://www.planeta.es/es</WebsiteLink>
+                </Website>
+            </Publisher>
+            <CityOfPublication>Barcelona</CityOfPublication>
+            <CountryOfPublication>ES</CountryOfPublication>
+            <PublishingStatus>04</PublishingStatus>
+            <PublishingDate>
+                <PublishingDateRole>01</PublishingDateRole>
+                <Date>20150115</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>02</PublishingDateRole>
+                <Date>20150115</Date>
+            </PublishingDate>
+            <PublishingDate>
+                <PublishingDateRole>19</PublishingDateRole>
+                <Date>20150115</Date>
+            </PublishingDate>
+            <SalesRights>
+                <SalesRightsType>02</SalesRightsType>
+                <Territory>
+                    <CountriesIncluded>ES</CountriesIncluded>
+                </Territory>
+            </SalesRights>
+        </PublishingDetail>
+        <RelatedMaterial>
+            <RelatedProduct>
+                <ProductRelationCode>13</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788498753486</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788498751017</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+            <RelatedProduct>
+                <ProductRelationCode>22</ProductRelationCode>
+                <ProductIdentifier>
+                    <ProductIDType>15</ProductIDType>
+                    <IDValue>9788498751918</IDValue>
+                </ProductIdentifier>
+            </RelatedProduct>
+        </RelatedMaterial>
+        <ProductSupply>
+            <SupplyDetail>
+                <Supplier>
+                    <SupplierRole>06</SupplierRole>
+                    <SupplierIdentifier>
+                        <SupplierIDType>01</SupplierIDType>
+                        <IDValue>Bookwire</IDValue>
+                    </SupplierIdentifier>
+                    <SupplierName>Bookwire</SupplierName>
+                </Supplier>
+                <ProductAvailability>20</ProductAvailability>
+                <SupplyDate>
+                    <SupplyDateRole>08</SupplyDateRole>
+                    <Date>20150115</Date>
+                </SupplyDate>
+                <Price>
+                    <PriceType>01</PriceType>
+                    <PriceAmount>6.99</PriceAmount>
+                    <Tax>
+                        <TaxRateCode>R</TaxRateCode>
+                    </Tax>
+                    <CurrencyCode>EUR</CurrencyCode>
+                    <Territory>
+                        <CountriesIncluded>ES</CountriesIncluded>
+                    </Territory>
+                </Price>
+            </SupplyDetail>
+        </ProductSupply>
+    </Product>
+</ONIXMessage>
